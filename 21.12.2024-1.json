@@ -1,0 +1,25 @@
+{
+    "name": "Adam Jones",
+    "age": 27,
+    "address": {
+        "street": "Tyler Light",
+        "city": "Danieltown",
+        "state": "Maryland",
+        "zip": "84220"
+    },
+    "contact": {
+        "phone": "(735)941-5328",
+        "servicePhone": "800684672"
+    },
+    "birthday": "1998-10-08",
+    "ip": "207.179.243.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel voice appear stand born agency choose share. These rest drug around until Mr.\nLevel sing tree paper. System fine personal staff still. Short name brother teacher thing.",
+        "bio": "Box ten believe physical read full successful when. Modern build throughout guy think goal anyone. Worker and concern. True analysis catch care foreign near."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
