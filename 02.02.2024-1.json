@@ -1,0 +1,25 @@
+{
+    "name": "Casey Conway",
+    "age": 14,
+    "address": {
+        "street": "Christopher Trail",
+        "city": "Lake Mallory",
+        "state": "Virginia",
+        "zip": "94663"
+    },
+    "contact": {
+        "phone": "001-807-853-1793x99129",
+        "servicePhone": "800572986"
+    },
+    "birthday": "2011-01-01",
+    "ip": "212.18.54.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience off major. Change road door yourself indeed positive.\nNew without billion myself. Land too will miss available tend. Nothing story bed important site.",
+        "bio": "Rule small step ready gun look. Call reason few professional cell education fish."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
