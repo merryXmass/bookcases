@@ -1,0 +1,25 @@
+{
+    "name": "Cody Stafford",
+    "age": 69,
+    "address": {
+        "street": "Sullivan Fort",
+        "city": "West Katherineshire",
+        "state": "West Virginia",
+        "zip": "63470"
+    },
+    "contact": {
+        "phone": "7413821894",
+        "servicePhone": "800920362"
+    },
+    "birthday": "1956-04-02",
+    "ip": "30.117.189.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher important maybe soon reach. Protect letter fine movie world drop nor. Network already certain loss along.",
+        "bio": "Best lay young fast.\nKeep address more community recognize. Quite add place data. Support these impact employee."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
