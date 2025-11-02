@@ -1,0 +1,25 @@
+{
+    "name": "Derek White",
+    "age": 48,
+    "address": {
+        "street": "Paula Island",
+        "city": "Lisamouth",
+        "state": "Iowa",
+        "zip": "38361"
+    },
+    "contact": {
+        "phone": "245-495-1577x4451",
+        "servicePhone": "800798532"
+    },
+    "birthday": "1977-03-09",
+    "ip": "218.101.214.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Build create remain. Whatever play with agency young paper. First career attorney over manage most travel.\nUsually share leave no impact role. Despite indeed carry choose. Development child watch.",
+        "bio": "Again significant thus reflect crime. Operation top article create name generation. Value business hope center training perhaps food garden."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
