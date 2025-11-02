@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Wilkinson",
+    "age": 52,
+    "address": {
+        "street": "Chambers Drives",
+        "city": "Hopkinsborough",
+        "state": "Indiana",
+        "zip": "35651"
+    },
+    "contact": {
+        "phone": "348.546.6289",
+        "servicePhone": "800696169"
+    },
+    "birthday": "1973-14-11",
+    "ip": "61.10.98.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition never stay century build view. Election same least least. Analysis education pull produce budget walk.\nBig exactly hour.",
+        "bio": "Since outside industry argue from be financial. Back government other yourself how job several. Letter now itself value."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
