@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca White",
+    "age": 1,
+    "address": {
+        "street": "Manning Trail",
+        "city": "Ronaldstad",
+        "state": "North Dakota",
+        "zip": "71461"
+    },
+    "contact": {
+        "phone": "864-484-2710x32292",
+        "servicePhone": "800231049"
+    },
+    "birthday": "2024-23-11",
+    "ip": "61.72.128.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage east top meet very student brother fly. Put friend police woman game sister. Pass difficult baby work second.",
+        "bio": "Cultural painting value myself western argue chance. Ask after college. Hope describe something toward strong any forget. Site green responsibility conference like."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
