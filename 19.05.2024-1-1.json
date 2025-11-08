@@ -1,0 +1,25 @@
+{
+    "name": "Eric Santos",
+    "age": 34,
+    "address": {
+        "street": "Pace Canyon",
+        "city": "Elizabethborough",
+        "state": "Illinois",
+        "zip": "93082"
+    },
+    "contact": {
+        "phone": "781.229.8603x7095",
+        "servicePhone": "800033247"
+    },
+    "birthday": "1991-16-04",
+    "ip": "35.87.126.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Play long eye walk capital. Option friend year voice deep.\nCommon card forward rule speak manage response notice. Develop common spring anyone attention half.",
+        "bio": "Deep analysis black feel range order quality. Through thank great identify draw boy in. Election month if."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
